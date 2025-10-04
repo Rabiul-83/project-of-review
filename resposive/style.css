@@ -1,0 +1,42 @@
+.container{
+
+    display: flex;
+   
+}
+.container img{
+    max-width: 100%;
+}
+.container div{
+    width: 50%;
+}
+@media screen and (max-width:550px) {
+    .container{
+        flex-direction: column;
+    }
+    li{
+        font-size: 30px;
+        background-color: red;
+    }
+    .container div{
+    width: 100%;
+}
+
+}
+
+/* -----------------box------------ */
+.box{
+    display: flex;
+    gap: 20px;
+
+}
+.box1{
+    background-color: rgb(79, 42, 165);  
+}
+.box1{
+    padding: 10px;
+}
+@media screen  and (max-width:510px){
+    .box{
+        flex-direction: column;
+    }
+}
